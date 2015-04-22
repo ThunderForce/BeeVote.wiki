@@ -126,6 +126,11 @@ Below the blue box (topic header) you can see all the proposal for the topic wit
   
 ![Vote button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/vote_Schermata_2015-04-14_alle_19_34_48/vote_Schermata_2015-04-14_alle_19_34_48-1.png) 
 
+- Detail of a proposal
+For see more detail of a proposal like its location on google maps click on the proposal itself.
+
+![Proposal details](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.55.png) 
+
 
 
   
