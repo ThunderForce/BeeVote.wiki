@@ -2,7 +2,7 @@ Go on http://beevote.appspot.com to reach Beevote. In the index page you can fin
 You have to subscribe to the system with a valid Google account.
   
 
-Signing in to the system
+**Signing in to the system**
      Click on the Login button in the index page.
      ![login button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Welcome_to_Beevote-1.png)
   
@@ -11,19 +11,21 @@ Sign in with a valid Google account
 ![google account](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Accedi_-_Google_Account/Accedi_-_Google_Account-1.png)
   
 
-Google will ask you your permission to use Beevote(permission insert here!).
+Google will ask you your permission to use Beevote.
+![google permission](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Screenshot_2015-04-23-10-27-37.png)
 Insert Name and Surname and click on Login.
 These are Name and Surname that will be shown in your Beevote profile and you can change them in a second moment.
+![new user](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/new user.png)
   
 
 - Home page
-     In home page you have the list of your current groups on left side under you profile box and the list of your current topics on the right side.
-For enter inside a group click on his green label bar on the left, this one will change color like in the image.
+     In home page you have the list of your current groups on left side under your profile box and the list of your current topics on the right side.
+To enter in a group click on his green label bar on the left, this one will change color like in the image.
 ![selected group](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/BeeVote/BeeVote-1.png)
   
 
-Now the right side of the page will change and you will see al the topics inside the selected group.
-If you click on a blue label bar of a Topi you will enter in it.
+Now the right side of the page will change and you will see all the topics inside the selected group.
+If you click on a blue label bar of a Topic you will enter in it.
 
 GROUP
 The group is shown on the right side, all the group details are in his green header on the top, under this there’s the topic list.
@@ -136,4 +138,3 @@ For see more detail of a proposal like its location on google maps click on the 
 
 
   
-
