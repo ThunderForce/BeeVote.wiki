@@ -143,11 +143,11 @@ For see a list of the members that have already voted a proposal you must click 
 The Button creation changes its functions based on the current page, when you will click on the red button it will show one or more buttons
 
 On the Home with any group selected you can create only a group.
-     ![Button on home page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/documentationPictures/Immagini Bottone e form/create group button.png)
+     ![Button on home page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create group button.png)
 Inside a Group you can create a topic inside the current group or another group.
- ![Button on group](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/documentationPictures/Immagini Bottone e form/create topic button.png)
+ ![Button on group](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create topic button.png)
 Inside a topic you can create a proposal for the topic itself or you can create a Topic inside the current group.
- ![Button on topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/documentationPictures/Immagini Bottone e form/create proposal button.png)
+ ![Button on topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create proposal button.png)
 
 
 - Creation of a group
