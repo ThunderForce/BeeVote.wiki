@@ -159,13 +159,16 @@ On the form for group creation you must insert a name for the new group, you can
 After you click on the red button you have to click on the blue button to create a new topic
 On the form for topic creation you have to insert a name for the topic, here you can select what you have already decided about the topic.
  ![Topic form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.15.png)
+  
 For example if you have already decided that the event will be in a certain place click on the place button, it will turn green and a new form field for place will appear. Write here the name of the place. For other details follow the same procedure.
  ![Topic form selection button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.24.png)
+  
 You can also optionally add a picture or other details, when you have finish click on create button. To abort the operation click on cancel button.
 
 - Creation of a proposal
 After you click on the red button you have to click on the yellow button for create a new proposal for the current topic.
 On the form for proposal creation you have to insert a title for the new proposal, you can also optionally add all the details that are not locked by the topic and a description. When you have finished click on create button. To abort the operation click on cancel button.
+  
  ![Proposal form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.43.16.png)
 
 
