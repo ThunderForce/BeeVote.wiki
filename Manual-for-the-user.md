@@ -3,8 +3,9 @@ You have to subscribe to the system with a valid Google account.
   
 
 # **Signing in to the system**
-     Click on the Login button in the index page.
-     ![login button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Welcome_to_Beevote-1.png)
+Click on the Login button in the index page.
+     
+![login button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Welcome_to_Beevote-1.png)
   
 
 ## Sign in with a valid Google account
