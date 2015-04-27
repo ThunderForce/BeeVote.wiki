@@ -130,7 +130,7 @@ For see more detail of a proposal like its location on google maps click on the 
 ## See who has voted a proposal:
 For see a list of the members that have already voted a proposal you must click on the vote button in the right up corner of the proposal.
   
-![Proposal details](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.55.png)
+![Proposal details](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.36.14.png)
   
 ## Creation Button
   
@@ -167,7 +167,7 @@ For example if you have already decided that the event will be in a certain plac
   
 You can also optionally add a picture or other details, when you have finish click on create button. To abort the operation click on cancel button.
 
-## - Creation of a proposal:
+## Creation of a proposal:
 After you click on the red button you have to click on the yellow button for create a new proposal for the current topic.
 On the form for proposal creation you have to insert a title for the new proposal, you can also optionally add all the details that are not locked by the topic and a description. When you have finished click on create button. To abort the operation click on cancel button.
   
