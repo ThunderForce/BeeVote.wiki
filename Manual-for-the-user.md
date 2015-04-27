@@ -140,24 +140,31 @@ For see a list of the members that have already voted a proposal you must click 
 
 - Creation Button
 ![creation button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/plus button.png)
+  
 The Button creation changes its functions based on the current page, when you will click on the red button it will show one or more buttons
 
 On the Home with any group selected you can create only a group.
      ![Button on home page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create group button.png)
+  
 Inside a Group you can create a topic inside the current group or another group.
+  
  ![Button on group](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create topic button.png)
+  
 Inside a topic you can create a proposal for the topic itself or you can create a Topic inside the current group.
+  
  ![Button on topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create proposal button.png)
 
 
 - Creation of a group
 After you click on the red button you must click on the green button for create a new group.
 On the form for group creation you must insert a name for the new group, you can also add optionally a description and a picture. When you have finished click on create button. To abort the operation click on cancel button.
+  
  ![Group form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.04.png)
 
 -Creation of a Topic
 After you click on the red button you have to click on the blue button to create a new topic
 On the form for topic creation you have to insert a name for the topic, here you can select what you have already decided about the topic.
+  
  ![Topic form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.15.png)
   
 For example if you have already decided that the event will be in a certain place click on the place button, it will turn green and a new form field for place will appear. Write here the name of the place. For other details follow the same procedure.
