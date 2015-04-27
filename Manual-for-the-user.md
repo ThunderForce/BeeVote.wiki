@@ -172,6 +172,16 @@ After you click on the red button you have to click on the yellow button for cre
 On the form for proposal creation you have to insert a title for the new proposal, you can also optionally add all the details that are not locked by the topic and a description. When you have finished click on create button. To abort the operation click on cancel button.
   
  ![Proposal form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.43.16.png)
+  
+  
+# Edit profile
+For edit your profile click on your name in the upper right corner of the page than click edit profile on the scroll bar.
+  
+![Edit profile form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.39.34.png)
+  
+On this form you can change your name, surname, profile picture and language of the system.
+For validate the changes click on the blue edit botton.
+
 
 
 
