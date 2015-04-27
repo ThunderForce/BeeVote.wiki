@@ -11,11 +11,13 @@ Click on the Login button in the index page.
 ## Sign in with a valid Google account
 ![google account](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Accedi_-_Google_Account/Accedi_-_Google_Account-1.png)
   
-
-Google will ask you your permission to use Beevote.
+Google will ask you your permission to use Beevote, please give the permission to use BeeVote.
+  
 ![google permission](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Screenshot_2015-04-23-10-27-37.png)
+  
 Insert Name and Surname and click on Login.
 These are Name and Surname that will be shown in your Beevote profile and you can change them in a second moment.
+  
 ![new user](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/new user.png)
   
   
@@ -28,6 +30,9 @@ To enter in a group click on his green label bar on the left, this one will chan
   
 Now the right side of the page will change and you will see all the topics inside the selected group.
 If you click on a blue label bar of a Topic you will enter in it.
+  
+  
+  
 
 # GROUP
 The group is shown on the right side, all the group details are in his green header on the top, under this there’s the topic list.
@@ -38,14 +43,16 @@ The header of the current group is a green box with all his info inside. We have
 ![group header](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2017.58.59.png)
   
 ## Edit group:
-click on the edit button on top right of the green box to show a popup form where you can change name, description and image of the current group. ![edit button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/edit_button_Schermata_2015-04-14_alle_17_58_59/edit_button_Schermata_2015-04-14_alle_17_58_59-1.png)
+Click on the edit button on top right of the green box to show a popup form where you can change name, description and image of the current group.
+  
+![edit button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/edit_button_Schermata_2015-04-14_alle_17_58_59/edit_button_Schermata_2015-04-14_alle_17_58_59-1.png)
   
 If you’re the admin of the group you can also delete the group from the popup form.
   
 ![edit popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.23.23.png)
   
 ## Notifications:
-click on the bell button on bottom right of the green box to show a popup where you can active an e-mail notifier for each new topic creation inside the specific group.
+Click on the bell button on bottom right of the green box to show a popup where you can active an e-mail notifier for each new topic creation inside the specific group.
   
 ![bell button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/allert_button_Schermata_2015-04-14_alle_17_58_59/allert_button_Schermata_2015-04-14_alle_17_58_59-1.png)
   
@@ -55,20 +62,25 @@ click on the bell button on bottom right of the green box to show a popup where 
 ![members button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/members_Schermata_2015-04-14_alle_17_58_59/members_Schermata_2015-04-14_alle_17_58_59-1.png)
   
 ## Member list:
-To show the members of the current group, to add new members to it or to delete yourself from it click on the members button on bottom right of the green box to show a popup. Here you can find the current member list with name, surname, image and e-mail.
+To show the members of the current group, to add new members to it or to delete yourself from it click on the members button on bottom right of the green box to show a popup.
+Here you can find the current member list with name, surname, image and e-mail.
   
 ![members button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.24.27.png)
   
 ## Add new member:
-On top of the popup you can search other beevote users to add to the group. You can insert the name and surname of who you want to add, and the system will suggest you the right user during you write. Click on the blue button near the textfield to add.
+On top of the popup you can search other beevote users to add to the group.
+_**You can insert the name and surname of who you want to add, and the system will suggest you the right user during you write.**_
+Click on the blue button near the textfield to add.
   
 ## Exit from a group:
 If you want to remove yourself from a group you can click on the red button near your name and surname in the member list.
 If you are the admin of the group you can remove everyone from the member list.
-Topic list
+
+## Topic list:
 Under the group header there is the topic list belonging to the current group. You can read all their details on the blue label bars. If you click on a blue label bar you’ll enter in the topic area.
   
-
+  
+  
 # Topic
 When you are in a topic area you can find the topic header and, under it, the proposal list.
   
@@ -80,7 +92,7 @@ The topic header is a blue box that contains all known details of the current to
 ![topic header](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.30.08.png)
   
 ## Edit topic:
-click on the bottom of the blue box to show a popup form where you can change the image of the current topic. 
+Click on the bottom of the blue box to show a popup form where you can change the image of the current topic. 
   
 ![edit button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/edit_Schermata_2015-04-14_alle_19_30_08/edit_Schermata_2015-04-14_alle_19_30_08-1.png)
   
@@ -96,7 +108,7 @@ click on the bell button on bottom  of the blue box to show a popup where you ca
 ![notification popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.10.png)
   
 ## Partecipation:
-If you are partecipating to a topic you will see a green button on the bottom right of the blue box (topic header), on this button there will be a text with "I partecipate" on it.
+If you are partecipating to a topic you will see a green button on the bottom right of the blue box (topic header), on this button there will be a text with "I partecipate".
   
 ![I partecipate](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.30.08.png)
   
@@ -151,17 +163,19 @@ Inside a topic you can create a proposal for the topic itself or you can create 
   
 ## Creation of a group:
 After you click on the red button you must click on the green button for create a new group.
-On the form for group creation you must insert a name for the new group, you can also add optionally a description and a picture. When you have finished click on create button. To abort the operation click on cancel button.
+On the form for group creation you must insert a name for the new group, you can also add optionally a description and a picture. When you have finished click on create button.
+To abort the operation click on cancel button.
   
 ![Group form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.04.png)
   
 ## Creation of a Topic:
-After you click on the red button you have to click on the blue button to create a new topic
+After you click on the red button you have to click on the blue button to create a new topic.
 On the form for topic creation you have to insert a name for the topic, here you can select what you have already decided about the topic.
   
 ![Topic form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.15.png)
   
-For example if you have already decided that the event will be in a certain place click on the place button, it will turn green and a new form field for place will appear. Write here the name of the place. For other details follow the same procedure.
+For example if you have already decided that the event will be in a certain place click on the place button, it will turn green and a new form field for place will appear.
+Write here the name of the place. For other details follow the same procedure.
   
 ![Topic form selection button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.24.png)
   
