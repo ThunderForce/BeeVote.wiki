@@ -2,12 +2,12 @@ Go on http://beevote.appspot.com to reach Beevote. In the index page you can fin
 You have to subscribe to the system with a valid Google account.
   
 
-**Signing in to the system**
+# **Signing in to the system**
      Click on the Login button in the index page.
      ![login button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Welcome_to_Beevote-1.png)
   
 
-Sign in with a valid Google account
+## Sign in with a valid Google account
 ![google account](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Accedi_-_Google_Account/Accedi_-_Google_Account-1.png)
   
 
@@ -18,7 +18,7 @@ These are Name and Surname that will be shown in your Beevote profile and you ca
 ![new user](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/new user.png)
   
 
-- Home page
+## - Home page
      In home page you have the list of your current groups on left side under your profile box and the list of your current topics on the right side.
 To enter in a group click on his green label bar on the left, this one will change color like in the image.
 ![selected group](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/BeeVote/BeeVote-1.png)
@@ -27,18 +27,18 @@ To enter in a group click on his green label bar on the left, this one will chan
 Now the right side of the page will change and you will see all the topics inside the selected group.
 If you click on a blue label bar of a Topic you will enter in it.
 
-GROUP
+# GROUP
 The group is shown on the right side, all the group details are in his green header on the top, under this there’s the topic list.
   
 
-- Group header:
+## - Group header:
 The header of the current group is a green box with all his info inside. We have the image, title, description and several buttons. 
   
 
 ![group header](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2017.58.59.png)
   
 
-- Edit group:
+## - Edit group:
 click on the edit button on top right of the green box to show a popup form where you can change name, description and image of the current group. ![edit button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/edit_button_Schermata_2015-04-14_alle_17_58_59/edit_button_Schermata_2015-04-14_alle_17_58_59-1.png)
   
 
@@ -46,7 +46,7 @@ If you’re the admin of the group you can also delete the group from the popup 
 ![edit popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.23.23.png)
   
 
-- Notifications:
+## - Notifications:
 click on the bell button on bottom right of the green box to show a popup where you can active an e-mail notifier for each new topic creation inside the specific group.
 ![bell button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/allert_button_Schermata_2015-04-14_alle_17_58_59/allert_button_Schermata_2015-04-14_alle_17_58_59-1.png)
   
@@ -54,39 +54,39 @@ click on the bell button on bottom right of the green box to show a popup where 
 ![notification popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.24.18.png)
   
 
-- Members button:
+## - Members button:
 ![members button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/members_Schermata_2015-04-14_alle_17_58_59/members_Schermata_2015-04-14_alle_17_58_59-1.png)
   
 
-- MEMBER LIST:
+## - Member list:
 To show the members of the current group, to add new members to it or to delete yourself from it click on the members button on bottom right of the green box to show a popup. Here you can find the current member list with name, surname, image and e-mail.
   
 
 ![members button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.24.27.png)
   
 
-- ADD NEW MEMBER:
+## - Add new member:
 On top of the popup you can search other beevote users to add to the group. You can insert the name and surname of who you want to add, and the system will suggest you the right user during you write. Click on the blue button near the textfield to add.
   
 
-- EXIT FROM A GROUP:
+## - Exit from a group:
 If you want to remove yourself from a group you can click on the red button near your name and surname in the member list.
 If you are the admin of the group you can remove everyone from the member list.
 Topic list
 Under the group header there is the topic list belonging to the current group. You can read all their details on the blue label bars. If you click on a blue label bar you’ll enter in the topic area.
   
 
-Topic
+# Topic
 When you are in a topic area you can find the topic header and, under it, the proposal list.
   
 ![topic header](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.42.png)
   
-Topic header
+## - Topic header:
 The topic header is a blue box that contains all known details of the current topic as image, title, description, creator and so on. 
   
 ![topic header](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.30.08.png)
   
-- Edit topic:
+## - Edit topic:
 click on the bottom of the blue box to show a popup form where you can change the image of the current topic. ![edit button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/edit_Schermata_2015-04-14_alle_19_30_08/edit_Schermata_2015-04-14_alle_19_30_08-1.png)
   
 
@@ -94,14 +94,14 @@ If you’re the creator of the topic you can also delete the topic from the popu
 ![edit popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.02.png)
   
 
-- Notifications:
+## - Notifications:
 click on the bell button on bottom  of the blue box to show a popup where you can active an e-mail notifier for each new proposal creation inside the specific topic.
 ![bell button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/allert_Schermata_2015-04-14_alle_19_30_08/allert_Schermata_2015-04-14_alle_19_30_08-1.png)
   
 
 ![notification popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.10.png)
   
-- Partecipation:
+## - Partecipation:
 If you are partecipating to a topic you will see a green button on the bottom right of the blue box (topic header), on this button there will be a text with "I partecipate" on it.
   
 ![I partecipate](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.30.08.png)
@@ -110,9 +110,9 @@ If you don't want to partecipate to this topic click on the green button with th
   
 ![I don't partecipate](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.33.42.png)
   
-IMPORTANT if you are not partecipating to a topic all your previous votes will be deleted and you won't be able to vote any proposal, however you can create new proposals
+_**IMPORTANT if you are not partecipating to a topic all your previous votes will be deleted and you won't be able to vote any proposal, however you can create new proposals**_
   
-- List of partecipants:
+## - List of partecipants:
 For see who is partecipating to this topic click on the members button on the button of the blue box (topic header).
   
 ![Members of the topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/partecipants_Schermata_2015-04-14_alle_19_30_08/partecipants_Schermata_2015-04-14_alle_19_30_08-1.png)
@@ -121,30 +121,32 @@ You will see a popup with all the users that are partecipating with their detail
   
 ![Members of the topic popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.33.54.png)
 
-- Vote a proposal:
+## - Vote a proposal:
 Below the blue box (topic header) you can see all the proposal for the topic with all their details, for vote one of the click on the Like button on the left of the yellow box.
  
 ![Topic page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.42.png)
   
 ![Vote button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/vote_Schermata_2015-04-14_alle_19_34_48/vote_Schermata_2015-04-14_alle_19_34_48-1.png) 
 
-- Detail of a proposal
+## - Detail of a proposal:
 For see more detail of a proposal like its location on google maps click on the proposal itself.
 
 ![Proposal details](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.55.png) 
 
-- See who has voted a proposal
+## - See who has voted a proposal:
 For see a list of the members that have already voted a proposal you must click on the vote button in the right up corner of the proposal.
 
 ![Proposal details](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.55.png)
 
-- Creation Button
+## - Creation Button
+  
 ![creation button](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/plus button.png)
   
 The Button creation changes its functions based on the current page, when you will click on the red button it will show one or more buttons
 
 On the Home with any group selected you can create only a group.
-     ![Button on home page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create group button.png)
+  
+![Button on home page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create group button.png)
   
 Inside a Group you can create a topic inside the current group or another group.
   
@@ -155,13 +157,13 @@ Inside a topic you can create a proposal for the topic itself or you can create 
  ![Button on topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create proposal button.png)
 
 
-- Creation of a group
+## - Creation of a group:
 After you click on the red button you must click on the green button for create a new group.
 On the form for group creation you must insert a name for the new group, you can also add optionally a description and a picture. When you have finished click on create button. To abort the operation click on cancel button.
   
  ![Group form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/Schermata 2015-04-22 alle 10.42.04.png)
 
--Creation of a Topic
+## - Creation of a Topic:
 After you click on the red button you have to click on the blue button to create a new topic
 On the form for topic creation you have to insert a name for the topic, here you can select what you have already decided about the topic.
   
@@ -172,7 +174,7 @@ For example if you have already decided that the event will be in a certain plac
   
 You can also optionally add a picture or other details, when you have finish click on create button. To abort the operation click on cancel button.
 
-- Creation of a proposal
+## - Creation of a proposal:
 After you click on the red button you have to click on the yellow button for create a new proposal for the current topic.
 On the form for proposal creation you have to insert a title for the new proposal, you can also optionally add all the details that are not locked by the topic and a description. When you have finished click on create button. To abort the operation click on cancel button.
   
