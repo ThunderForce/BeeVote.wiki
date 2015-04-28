@@ -21,4 +21,4 @@ The web page is themed with Bootstrap, a popular jQuery-dependant framework for 
 responsive applications on the web. The theme used is Material Design,
 which let us use the new Google Material Design
 
-The application is available at <beevote.appspot.com>
+The application is available at <https://beevote.appspot.com/>
