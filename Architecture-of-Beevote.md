@@ -26,6 +26,9 @@ The application is available at <https://beevote.appspot.com/>
 ## To try Beevote in localhost
 
 1- Install Google App Engine (GAE) local cosole with python sdk <https://cloud.google.com/appengine/downloads>.
+  
 2- Download the zip file from Beevote repository on Github <https://github.com/thunderforce/beevote>.
+  
 3- Create a new project on GAE and link the zip content to the project.
+  
 4- Click on Browse button to run the application in localhost (defalut port :8080).
