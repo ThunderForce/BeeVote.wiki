@@ -15,7 +15,7 @@ Google will ask you your permission to use Beevote, please give the permission t
   
 ![google permission](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Screenshot_2015-04-23-10-27-37.png)
   
-Insert Name and Surname and click on Login.
+Insert Name and Surname and click on Submit.
 These are Name and Surname that will be shown in your Beevote profile and you can change them in a second moment.
   
 ![new user](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/new user.png)
@@ -69,7 +69,7 @@ Here you can find the current member list with name, surname, image and e-mail.
   
 ## Add new member:
 On top of the popup you can search other beevote users to add to the group.
-_**You can insert the name and surname of who you want to add, and the system will suggest you the right user during you write.**_
+_**You can insert the name and surname of who you want to add, and the system will suggest you the right user while you are writing.**_
 Click on the blue button near the textfield to add.
   
 ## Exit from a group:
@@ -128,7 +128,7 @@ You will see a popup with all the users that are partecipating with their detail
 ![Members of the topic popup](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.33.54.png)
 
 ## Vote a proposal:
-Below the blue box (topic header) you can see all the proposal for the topic with all their details, for vote one of the click on the Like button on the left of the yellow box.
+Below the blue box (topic header) you can see all the proposal for the topic with all their details, to vote one of the click on the Like button on the left of the yellow box.
  
 ![Topic page](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.34.42.png)
   
@@ -162,7 +162,7 @@ Inside a topic you can create a proposal for the topic itself or you can create 
  ![Button on topic](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Immagini Bottone e form/create proposal button.png)
   
 ## Creation of a group:
-After you click on the red button you must click on the green button for create a new group.
+After you click on the red button you must click on the green button to create a new group.
 On the form for group creation you must insert a name for the new group, you can also add optionally a description and a picture. When you have finished click on create button.
 To abort the operation click on cancel button.
   
@@ -189,7 +189,7 @@ On the form for proposal creation you have to insert a title for the new proposa
   
   
 # Edit profile
-For edit your profile click on your name in the upper right corner of the page than click edit profile on the scroll bar.
+To edit your profile click on your name in the upper right corner of the page than click edit profile on the scroll bar.
   
 ![Edit profile form](https://github.com/ThunderForce/BeeVote/blob/master/documentationPictures/Schermata%202015-04-14%20alle%2019.39.34.png)
   
